@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fishery"
+version = "1.0.0"
+description = "海区分层抽样加权高尾核算服务 + 捕捞配额审批台"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["fishery"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
